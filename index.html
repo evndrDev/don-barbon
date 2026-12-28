@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don Barbon | Barbearia</title>
+    <link rel="stylesheet" href="../styles/style.css">
+
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2>DON BARBON</h2>
+            <span>Estilo é atitude</span>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="menu">
+            <a href="#inicio">Inicío</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <a class="btn-agendar" href="https://wa.me/5511997057506?text=Ol%C3%A1!+Gostaria+de+agendar+um+hor%C3%A1rio+na+Don+Barbon.&utm_source=chatgpt.com" 
+            target="_blank"
+            rel="noopener noreferrer">
+            Agende seu horário
+        </a>
+    </header>
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-conteudo">
+                <p class="subtitulo">BARBEARIA</p>
+                <h1>DON BARBON</h1>
+                <h2>Estilo e atitude.</h2>
+                <p>
+                    Mais que um corte,
+                    uma experiência.
+                </p>
+                <a class="btn-agendar" 
+                    href="https://wa.me/5511997057506?text=Ol%C3%A1!+Gostaria+de+agendar+um+hor%C3%A1rio+na+Don+Barbon.&utm_source=chatgpt.com" 
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Agende seu horário
+                </a>
+            </div>
+        </section>
+        
+        <section class="diferenciais">
+            <div>Cuidado que você merece</div>
+            <div>Ambiente confortável</div>
+            <div>Detalhes que fazem a diferença</div>
+            <div>Atendimento de qualidade</div>
+        </section>
+
+        <section id="Sobre" class="sobre">
+            <div>
+                <img src="../assets/barbearia.jpg" alt="Interior da Barbearia Don Barbon">
+            </div>
+            <div>
+                <h2>Sobre a Don Barbon</h2>
+                <p>
+                    Na Don Barbon, acreditamos que o estilo vai além da aparência. Cada detalhe é pensado para oferecer uma experiência única, com atendimento de qualidade, ambiente acolhedor e um toque de classe.
+                </p>
+            </div>
+        </section>
+
+        <section id="servicos" class="servicos">
+
+            <h2>Nossos Serviços</h2>
+
+            <div class="servicos-carousel">
+                <button class="carousel-btn anterior" id="servicosAnterior" aria-label="Serviços anteriores">
+                    &#10094;
+                </button>
+
+                <div class="servicos-container">
+                    <article class="servico">
+                        <img src="../assets/barba-finalizada.jpg" alt="Corte masculino">
+                        <h3>Corte masculino</h3>
+                    </article>
+
+                    <article class="servico">
+                        <img src="../assets/barbaterapia.jpg" alt="Barbaterapia">
+                        <h3>Barbaterapia</h3>
+                    </article>
+
+                    <article class="servico">
+                        <img src="../assets/corte-degrade.jpg" alt="Degradê preciso">
+                        <h3>Degradê preciso</h3>
+                    </article>
+
+                    <article class="servico">
+                        <img src="../assets/sobrancelha.jpg" alt="Sobrancelha masculina">
+                        <h3>Sobrancelha masculina</h3>
+                    </article>
+                </div>
+
+                <button class="carousel-btn proximo" id="servicosProximo" aria-label="Próximos serviços">
+                &#10095;
+                </button>
+            </div>
+        </section>
+
+        <section class="galeria" id="galeria">
+            <div class="galeria-titulo">
+                <span>NOSSO TRABALHO</span>
+                <h2>Estilo que <span>impressiona.</span></h2>
+                <p>
+                    Confira alguns dos nossos trabalhos
+                    e encontre o estilo que combina com você.
+                </p>
+            </div>
+            <div class="galeria-container">
+                <div class="galeria-item">
+                    <img src="../assets/corte-degrade.jpg" 
+                         alt="Corte masculino degradê">
+                    <div class="galeria-overlay">
+                        <h3>Degradê</h3>
+                        <span>Estilo e precisão</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item">
+                    <img src="../assets/barba-finalizada.jpg" 
+                         alt="Barba profissional finalizada">
+                    <div class="galeria-overlay">
+                        <h3>Barba</h3>
+                        <span>Acabamento impecável</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item">
+                    <img src="../assets/sobrancelha.jpg" 
+                         alt="Design de sobrancelha">
+                    <div class="galeria-overlay">
+                        <h3>Sobrancelha</h3>
+                        <span>Detalhes fazem a diferença</span>
+                    </div>
+                </div>
+
+                <div class="galeria-item">
+                    <img src="../assets/barbaterapia.jpg" 
+                         alt="Experiência de barbaterapia">
+                    <div class="galeria-overlay">
+                        <h3>Barbaterapia</h3>
+                        <span>Cuidado e experiência</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="depoimentos">
+            <h2>Depoimentos</h2>
+
+            <blockquote>
+                "Atendimento impecável, ambiente top e um corte sensacional!"
+            </blockquote>
+
+            <p>★★★★★</p>
+            <span>Cliente Don Barbon</span>
+        </section>
+    </main>
+    <footer id="contato">
+        <h2>Faça seu horário</h2>
+        <p>WhatsApp: 11 99705-7506</p>
+        <p>Instagram: @Chrigorribeiro</p>
+        <p>Localização: Pátio do Posto</p>
+        <span>Don Barbon - Estilo e atitude.</span>
+    </footer>
+    <button id="btnTopo" onclick="topFunction()" title="Voltar ao topo">
+        ↑
+    </button>
+    <script src="../js/script.js"></script>
+</body>
+</html>
